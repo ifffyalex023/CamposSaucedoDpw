@@ -1,0 +1,133 @@
+:root {
+    --primary-color: #004085; /* Azul institucional */
+    --accent-color: #e3342f;  /* Rojo para detalles */
+    --bg-light: #f8f9fa;
+    --promo-bg: #e9ecef;
+    --destacado-bg: #fff3cd;
+}
+body {
+    background-color: var(--bg-light);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+}
+a { color: #1212D7; }
+ a:hover { color: #2424D7; }
+ a:visited { color: #0505D7; }
+ .table ul { padding-left: 20px; margin-top: 8px; }
+ .table li { margin-bottom: 5px; text-align: justify; }
+.carousel { max-width: 600px; margin: 0 auto; }
+.bg-promo { background-color: #55BBFF; }
+.bg-destacado { background-color: #FF9732; }
+.custom-border {
+    border: 3px solid #333;
+}
+.form-container {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+}
+:root {
+    --primary-color: #004085; /* Azul institucional */
+    --accent-color: #e3342f;  /* Rojo para detalles */
+    --bg-light: #f8f9fa;
+    --promo-bg: #e9ecef;
+    --destacado-bg: #fff3cd;
+}
+
+.navbar {
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    font-weight: 600;
+}
+
+.nav-link:hover {
+    color: #ffc107 !important; /* Dorado al pasar el mouse */
+    transition: 0.3s;
+}
+
+.img-fluid.w-100 {
+    border-bottom: 4px solid var(--primary-color);
+}
+
+main.container {
+    border-top: 5px solid var(--primary-color);
+}
+
+.col-6.col-md-3 img, .col-md-4 img {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    cursor: pointer;
+}
+
+.col-6.col-md-3 img:hover, .col-md-4 img:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.bg-promo {
+    background-color: var(--promo-bg);
+    border-radius: 8px;
+    transition: background 0.3s;
+}
+
+.bg-promo:hover {
+    background-color: #dee2e6;
+}
+
+.bg-destacado {
+    background-color: #ffffff;
+    border: 1px solid #ffeeba;
+    border-left: 5px solid #ffc107;
+    border-radius: 8px;
+}
+
+.custom-border {
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+h1, h2, h3 {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 800;
+    color: var(--primary-color);
+}
+
+.max-width-io img {
+    width: 60px;
+    transition: filter 0.3s, transform 0.3s;
+}
+
+.max-width-io img:hover {
+    filter: brightness(1.2);
+    transform: scale(1.1);
+}
+
+/* Tabla de Pie de Página (Mejorando la tabla antigua) */
+table {
+    border: none !important;
+    background: var(--primary-color);
+    border-radius: 50px;
+    overflow: hidden;
+    margin-bottom: 40px;
+}
+
+table td {
+    padding: 15px !important;
+}
+
+table a {
+    color: white !important;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+table a:hover {
+    color: #ffc107 !important;
+}
+
+/* Botones de búsqueda */
+.btn-outline-light:hover {
+    background-color: #ffc107;
+    color: #000;
+    border-color: #ffc107;
+}
